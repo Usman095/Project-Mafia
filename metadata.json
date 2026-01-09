@@ -1,0 +1,5 @@
+{
+  "name": "Mafia Vote",
+  "description": "A real-time multiplayer voting game for Mafia. Create lobbies, vote on suspects, and manage the game state as an admin. Synchronized across tabs for local multiplayer simulation.",
+  "requestFramePermissions": []
+}
